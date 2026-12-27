@@ -1,19 +1,19 @@
-# Event registration follow-up
+# Confirm event registrations automatically
 
-**Platform:** Zapier
+## The business problem
 
-Records event registrations and sends an email based on the chosen event.
+Organisers spend time recording sign-ups and emailing each attendee.
 
-![Workflow](screenshot.png)
+## How this helps
 
-## How it works
+Designed to record every registration and send the email that matches the chosen event.
 
-1. A new Google Forms response starts the Zap.
-2. Two Formatter steps prepare the text, including the first name.
-3. A row is created in Google Sheets.
-4. After a delay and filter, paths split into Annual Business Summit, Leadership Masterclass, Tech Innovators Conference and a fallback.
-5. Each path sends a Gmail message; the Summit path also sends a later follow-up.
+## What happens
 
-**Tools:** Google Forms, Formatter, Google Sheets, Delay, Filter, Paths, Gmail
+1. Someone registers.
+2. Their details are saved.
+3. They receive an email for their event, with a later follow-up for the Business Summit.
 
-**Note:** Has an unpublished draft when captured.
+![How it is built](screenshot.png)
+
+**Built with:** Zapier
